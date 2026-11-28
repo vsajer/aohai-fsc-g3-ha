@@ -1,3 +1,8 @@
+## 4.1.0
+
+- Nová ikona a logo pro AOHAI FSC-G3 včetně variant pro displeje s vyšší hustotou pixelů.
+- Odstraněna převzatá grafika SANDISOLAR z aktivních souborů značky.
+
 ## 4.0.2
 
 - Opraveno odeslání formuláře USB/RS485 v Home Assistantu ([#1](https://github.com/vsajer/aohai-fsc-g3-ha/issues/1)).
