@@ -1,5 +1,7 @@
 # AOHAI FSC-G3 Modbus pro Home Assistant
 
+[![GitHub stars](https://img.shields.io/github/stars/vsajer/aohai-fsc-g3-ha?style=flat&label=GitHub%20stars)](https://github.com/vsajer/aohai-fsc-g3-ha/stargazers)
+
 [🇵🇱 Instrukcja po polsku](README_PL.md)
 
 Experimentální HACS integrace pro **AOHAI FSC-8/10/12K1P-BL-G3**, odvozená z [SANDISOLAR HA](https://github.com/vsajer/sandisolar-ha). Projekt zatím nemá potvrzený test se skutečným měničem FSC-G3. Kompatibilita jednotlivých verzí a firmwarů vyžaduje zpětnou vazbu testerů.
@@ -9,7 +11,7 @@ Obsahuje senzory, výpočty, nastavení baterie, přepínače a výběry převza
 ## Instalace
 
 1. V HACS → Integrace → Vlastní repozitáře přidejte `https://github.com/vsajer/aohai-fsc-g3-ha`, kategorii Integration.
-2. Nainstalujte výchozí větev, restartujte Home Assistant a přidejte **AOHAI FSC-G3 Modbus**.
+2. Stáhněte nejnovější vydanou verzi, restartujte Home Assistant a přidejte **AOHAI FSC-G3 Modbus**.
 3. Nastavte sériový port, baud rate a Modbus ID podle svého připojení. Výchozí hodnoty jsou 9600, 1 a 8N1.
 
 Kromě USB–RS485 je od verze 0.4.0 dostupné experimentální připojení přes Modbus TCP/RTU bránu. Postup pro [USR-DR164 přes Wi-Fi](docs/USR-DR164-CS.md). Připojení ESPHome k UART originálního Wi-Fi modulu je samostatné řešení. Jeden sériový port nesdílejte současně s jiným masterem.

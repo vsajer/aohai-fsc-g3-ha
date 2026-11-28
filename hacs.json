@@ -1,5 +1,8 @@
 {
   "name": "AOHAI FSC-G3 Modbus (experimental)",
   "render_readme": true,
-  "homeassistant": "2025.5.0"
+  "homeassistant": "2025.5.0",
+  "zip_release": true,
+  "filename": "aohai_fsc_g3.zip",
+  "hide_default_branch": true
 }

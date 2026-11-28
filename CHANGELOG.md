@@ -1,3 +1,9 @@
+## 4.2.0
+
+- Instalační balíček ZIP pro Home Assistant Marketplace a HACS.
+- GitHub eviduje stažení přiloženého balíčku.
+- Odznak s počtem hvězdiček na GitHubu v českém a polském návodu.
+
 ## 4.1.0
 
 - Nová ikona a logo pro AOHAI FSC-G3 včetně variant pro displeje s vyšší hustotou pixelů.

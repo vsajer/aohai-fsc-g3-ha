@@ -1,5 +1,7 @@
 # AOHAI FSC-G3 Modbus dla Home Assistant
 
+[![GitHub stars](https://img.shields.io/github/stars/vsajer/aohai-fsc-g3-ha?style=flat&label=GitHub%20stars)](https://github.com/vsajer/aohai-fsc-g3-ha/stargazers)
+
 Eksperymentalna integracja HACS dla AOHAI FSC-8/10/12K1P-BL-G3, oparta na projekcie [SANDISOLAR HA](https://github.com/vsajer/sandisolar-ha). Protokół Modbus RTU V2.14 został udostępniony przez producenta.
 
 **Integracja nie została jeszcze przetestowana na rzeczywistym falowniku.** Różnice pomiędzy modelami i wersjami oprogramowania wymagają sprawdzenia przez testerów.
