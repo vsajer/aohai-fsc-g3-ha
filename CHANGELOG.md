@@ -1,3 +1,6 @@
+## 4.0.2
+
+- Opraveno odeslání formuláře USB/RS485 v Home Assistantu ([#1](https://github.com/vsajer/aohai-fsc-g3-ha/issues/1)).
 
 AOHAI FSC-G3 Modbus pro Home Assistant
 🇵🇱 Instrukcja po polsku
